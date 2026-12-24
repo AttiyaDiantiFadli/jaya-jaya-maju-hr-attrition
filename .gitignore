@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Hasil prediksi (dibuat ulang saat menjalankan prediction.py)
+prediction_result.csv
+
+# Dataset lokal (diunduh otomatis oleh notebook/prediction.py)
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
